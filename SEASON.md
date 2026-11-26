@@ -4,30 +4,33 @@ Interim, from the hub's WIS scores (`model-evaluation/latest-forecast_scores.csv
 
 | comparator | ratio | shared cells | rounds | ranked |
 |---|---|---|---|---|
-| respicast-hubEnsemble | 0.99 | 220 | 3 |  |
-| respicast-quantileBaseline | 0.74 | 220 | 3 |  |
-| DHauser-FluChronos | 1.02 | 220 | 3 | yes |
-| ECDC-SARIMA | 0.70 | 201 | 3 | yes |
-| ECDC-soca_simplex | 0.77 | 215 | 3 | yes |
-| ISI-LightGBM | 0.88 | 220 | 3 | yes |
-| ISI-RespiVAR | 0.97 | 218 | 3 | yes |
-| ISI-Respiro | 0.99 | 188 | 3 | yes |
-| IceLab-EDM | 1.01 | 220 | 3 | yes |
-| ItaLuxColab-EpiEKF | 0.58 | 116 | 3 | yes |
-| ItaLuxColab-EpiNetEKF | 0.73 | 114 | 3 | yes |
-| NDP-v1 | 0.82 | 52 | 1 | no |
-| QMUL-ARIMA | 0.60 | 94 | 3 | no |
-| QMUL-SEIR | 0.56 | 81 | 3 | no |
-| QMUL-SEIR_agumented | 0.42 | 70 | 3 | no |
-| RIVM-KFdlm | 0.60 | 115 | 3 | yes |
-| fluxengine-chronos2 | 0.99 | 5 | 2 | no |
-| fluxengine-triad | 0.95 | 6 | 3 | no |
-| safinea-PRFM | 0.70 | 217 | 3 | yes |
+| respicast-hubEnsemble | 1.00 | 376 | 4 |  |
+| respicast-quantileBaseline | 0.74 | 376 | 4 |  |
+| AbelAI-Simons297M | 1.06 | 35 | 1 | no |
+| DHauser-FluChronos | 1.08 | 376 | 4 | yes |
+| ECDC-SARIMA | 0.69 | 339 | 4 | yes |
+| ECDC-soca_simplex | 0.75 | 365 | 4 | yes |
+| ISI-LightGBM | 0.84 | 376 | 4 | yes |
+| ISI-RespiVAR | 0.88 | 370 | 4 | yes |
+| ISI-Respiro | 1.00 | 318 | 4 | yes |
+| IceLab-EDM | 0.98 | 376 | 4 | yes |
+| ItaLuxColab-EpiEKF | 0.61 | 203 | 4 | yes |
+| ItaLuxColab-EpiNetEKF | 0.79 | 196 | 4 | yes |
+| NDP-v1 | 0.82 | 81 | 1 | no |
+| QMUL-ARIMA | 0.69 | 159 | 4 | no |
+| QMUL-SEIR | 0.66 | 137 | 4 | no |
+| QMUL-SEIR_agumented | 0.55 | 117 | 4 | no |
+| RIVM-KFdlm | 0.63 | 200 | 4 | yes |
+| UMass-axial_r2 | 0.77 | 37 | 1 | no |
+| fluxengine-chronos2 | 1.05 | 7 | 2 | no |
+| fluxengine-triad | 1.07 | 10 | 4 | no |
+| safinea-PRFM | 0.64 | 370 | 4 | yes |
 
 By round, vs respicast-hubEnsemble:
 
 | round | ratio | cells |
 |---|---|---|
-| 2026-10-28 | 1.00 | 110 |
-| 2026-11-04 | 0.93 | 73 |
-| 2026-11-11 | 0.94 | 37 |
+| 2026-10-28 | 0.98 | 149 |
+| 2026-11-04 | 0.98 | 112 |
+| 2026-11-11 | 0.92 | 76 |
+| 2026-11-18 | 0.98 | 39 |
