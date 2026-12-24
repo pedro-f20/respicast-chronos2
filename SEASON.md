@@ -4,32 +4,32 @@ Interim, from the hub's WIS scores (`model-evaluation/latest-forecast_scores.csv
 
 | comparator | ratio | shared cells | rounds | ranked |
 |---|---|---|---|---|
-| respicast-hubEnsemble | 0.98 | 867 | 7 |  |
-| respicast-quantileBaseline | 0.67 | 867 | 7 |  |
-| AbelAI-Simons297M | 0.94 | 230 | 2 | no |
-| CI-ci_proto | 1.03 | 253 | 3 | no |
-| DHauser-FluChronos | 0.99 | 867 | 7 | yes |
-| ECDC-SARIMA | 0.69 | 767 | 7 | yes |
-| ECDC-soca_simplex | 0.63 | 847 | 7 | yes |
-| EvaBAV-Mix | 1.06 | 42 | 1 | no |
-| EvaBAV-XT | 0.98 | 42 | 1 | no |
-| ISI-GLEAM | 0.62 | 93 | 2 | no |
-| ISI-LightGBM | 0.88 | 867 | 7 | yes |
-| ISI-RespiVAR | 0.81 | 857 | 7 | yes |
-| ISI-Respiro | 0.99 | 714 | 7 | yes |
-| ISI-TriFM | 1.01 | 124 | 2 | no |
-| IceLab-EDM | 0.84 | 864 | 7 | yes |
-| ItaLuxColab-EpiEKF | 0.70 | 464 | 7 | yes |
-| ItaLuxColab-EpiNetEKF | 0.84 | 449 | 7 | yes |
+| respicast-hubEnsemble | 0.99 | 1024 | 8 |  |
+| respicast-quantileBaseline | 0.68 | 1024 | 8 |  |
+| AbelAI-Simons297M | 1.01 | 266 | 2 | no |
+| CI-ci_proto | 1.07 | 412 | 4 | no |
+| DHauser-FluChronos | 1.10 | 1024 | 8 | yes |
+| ECDC-SARIMA | 0.69 | 901 | 8 | yes |
+| ECDC-soca_simplex | 0.63 | 998 | 8 | yes |
+| EvaBAV-Mix | 1.14 | 114 | 2 | no |
+| EvaBAV-XT | 1.00 | 116 | 2 | no |
+| ISI-GLEAM | 0.73 | 177 | 3 | no |
+| ISI-LightGBM | 0.96 | 1024 | 8 | yes |
+| ISI-RespiVAR | 0.79 | 1010 | 8 | yes |
+| ISI-Respiro | 1.02 | 842 | 8 | yes |
+| ISI-TriFM | 0.98 | 239 | 3 | no |
+| IceLab-EDM | 0.93 | 1016 | 8 | yes |
+| ItaLuxColab-EpiEKF | 0.78 | 549 | 8 | yes |
+| ItaLuxColab-EpiNetEKF | 0.85 | 529 | 8 | yes |
 | NDP-v1 | 0.79 | 110 | 1 | no |
-| QMUL-ARIMA | 0.78 | 361 | 7 | no |
-| QMUL-SEIR | 0.61 | 313 | 7 | no |
-| QMUL-SEIR_agumented | 0.69 | 262 | 7 | no |
-| RIVM-KFdlm | 0.66 | 459 | 7 | yes |
-| UMass-axial_r2 | 0.76 | 395 | 4 | no |
+| QMUL-ARIMA | 0.74 | 425 | 8 | no |
+| QMUL-SEIR | 0.56 | 371 | 8 | no |
+| QMUL-SEIR_agumented | 0.61 | 306 | 8 | no |
+| RIVM-KFdlm | 0.71 | 539 | 8 | yes |
+| UMass-axial_r2 | 0.84 | 544 | 5 | yes |
 | fluxengine-chronos2 | 0.94 | 8 | 2 | no |
-| fluxengine-triad | 0.73 | 22 | 7 | no |
-| safinea-PRFM | 0.53 | 863 | 7 | yes |
+| fluxengine-triad | 0.81 | 26 | 8 | no |
+| safinea-PRFM | 0.57 | 1018 | 8 | yes |
 
 By round, vs respicast-hubEnsemble:
 
@@ -38,7 +38,8 @@ By round, vs respicast-hubEnsemble:
 | 2026-10-28 | 1.00 | 150 |
 | 2026-11-04 | 0.99 | 152 |
 | 2026-11-11 | 0.92 | 156 |
-| 2026-11-18 | 0.96 | 156 |
-| 2026-11-25 | 0.92 | 122 |
-| 2026-12-02 | 1.04 | 89 |
-| 2026-12-09 | 1.03 | 42 |
+| 2026-11-18 | 0.95 | 154 |
+| 2026-11-25 | 0.92 | 158 |
+| 2026-12-02 | 1.05 | 132 |
+| 2026-12-09 | 1.06 | 83 |
+| 2026-12-16 | 1.13 | 39 |
