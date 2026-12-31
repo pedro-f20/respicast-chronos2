@@ -1,36 +1,36 @@
 {
-  "headline": "Better than 10 of 12 teams; 1% less error than the hub ensemble",
-  "period": "2026-27 season, 8 rounds scored, interim; updated 2026-12-24",
+  "headline": "Better than 9 of 12 teams; 3% more error than the hub ensemble",
+  "period": "2026-27 season, 9 rounds scored, interim; updated 2026-12-31",
   "rows": [
     {
       "measure": "Us vs hub ensemble",
-      "value": "0.99",
-      "range": "1024 cells"
+      "value": "1.03",
+      "range": "1184 cells"
     },
     {
       "measure": "Us vs baseline",
-      "value": "0.68",
-      "range": "1024 cells"
+      "value": "0.71",
+      "range": "1184 cells"
     },
     {
       "measure": "Us vs DHauser-FluChronos",
-      "value": "1.10",
-      "range": "1024 cells"
+      "value": "1.22",
+      "range": "1184 cells"
     },
     {
       "measure": "Us vs ISI-Respiro",
-      "value": "1.02",
-      "range": "842 cells"
+      "value": "1.10",
+      "range": "978 cells"
     },
     {
       "measure": "Us vs ISI-LightGBM",
-      "value": "0.96",
-      "range": "1024 cells"
+      "value": "1.03",
+      "range": "1184 cells"
     },
     {
       "measure": "Us vs IceLab-EDM",
-      "value": "0.93",
-      "range": "1016 cells"
+      "value": "0.99",
+      "range": "1168 cells"
     }
   ]
 }
